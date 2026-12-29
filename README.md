@@ -17,6 +17,8 @@
 <img src="https://img.shields.io/badge/Java-Development-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
 </a>
 
+<img src="https://komarev.com/ghpvc/?username=itmahy001&style=for-the-badge&color=4F46E5&label=PROFILE+VIEWS"/>
+
 </div>
 
 ---
@@ -199,6 +201,16 @@ Build reliable systems, integrate intelligent technologies, and create software 
 
 ---
 
+## 🏆 GITHUB TROPHIES | 成就展示
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=itmahy001&theme=onedark&margin-w=15&margin-h=15&column=7&no-frame=true" />
+
+</div>
+
+---
+
 ## 🏗️ SOFTWARE ARCHITECTURE | 软件架构能力
 
 <div align="center">
@@ -281,6 +293,20 @@ Java 企业级应用与全栈软件工程实践。
 
 ---
 
+## 📌 PINNED REPOSITORIES | 精选仓库
+
+<div align="center">
+
+<a href="https://github.com/itmahy001/itmahy001">
+  <img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=itmahy001&repo=itmahy001&theme=tokyonight&hide_border=true" />
+</a>
+
+<!-- 新增仓库后，复制上方 <a>...</a> 块并替换 repo 名即可添加更多精选卡片 -->
+
+</div>
+
+---
+
 ## 📊 GITHUB ANALYTICS | 开发数据
 
 <div align="center">
@@ -292,6 +318,34 @@ Java 企业级应用与全栈软件工程实践。
 <br/><br/>
 
 <img width="95%" src="https://streak-stats.demolab.com?user=itmahy001&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+### ⏱️ CODING TIME | 编码时长
+
+<img src="https://github-readme-stats.vercel.app/api/wakatime?username=itmahy001&theme=tokyonight&hide_border=true&layout=compact" />
+
+<br/><br/>
+
+### 🎯 RECENT ACTIVITY | 最近动态
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=itmahy001&theme=tokyo-night&hide_border=true&area=true" />
+
+<br/><br/>
+
+### 🐍 CONTRIBUTION SNAKE | 贡献贪吃蛇
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itmahy001/itmahy001/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itmahy001/itmahy001/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/itmahy001/itmahy001/output/github-contribution-grid-snake.svg" />
+</picture>
+
+<br/><br/>
+
+### 🧊 3D CONTRIBUTION | 3D 贡献日历
+
+<img width="95%" src="./profile-3d-contrib/profile-night-green.svg" alt="3D contribution calendar" />
 
 </div>
 
