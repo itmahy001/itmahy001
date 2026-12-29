@@ -1,92 +1,98 @@
 
-<!-- =====================================================
-     MAHY | GitHub Profile README
-     GitHub: itmahy001
-     ===================================================== -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B1A,45:312E81,100:2563EB&height=230&section=header&text=MAHY&fontSize=72&fontColor=FFFFFF&fontAlignY=38&desc=JAVA%20FULL-STACK%20%7C%20AI%20SOLUTIONS%20DEVELOPER&descAlignY=62&descSize=17&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,40:1E1B4B,100:2563EB&height=250&section=header&text=MAHY&fontSize=85&fontColor=FFFFFF&fontAlignY=38&desc=FULL-STACK%20ENGINEER%20%7C%20AI%20SOLUTIONS%20DEVELOPER&descAlignY=62&descSize=17&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=8B9CFB&center=true&vCenter=true&width=750&lines=Building+Scalable+Software+Solutions;Java+%7C+Frontend+%7C+Backend+%7C+Database;AI+Application+Design+%26+Development;From+Architecture+to+Implementation" alt="Typing SVG" />
-
-### Hi, I'm Mahy 👋
-
-**Java Full-Stack Engineer | AI Solutions Developer**
-
-Designing, engineering and building complete software solutions.
-
-从前端到后端，从数据库到中间件，从系统架构到 AI 应用，
-探索技术边界，打造完整、可靠、智能的软件产品。
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=8B9CFB&center=true&vCenter=true&width=800&lines=Java+Full-Stack+Engineering;Frontend+%7C+Backend+%7C+Database+%7C+Middleware;AI+Application+Design+%26+Development;From+System+Architecture+to+Intelligent+Products" />
 
 <br/>
 
 <a href="https://github.com/itmahy001">
-  <img src="https://img.shields.io/badge/GitHub-itmahy001-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GitHub-itmahy001-111827?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://github.com/itmahy001?tab=repositories">
-  <img src="https://img.shields.io/badge/Repositories-Explore-2563EB?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/Explore-My%20Projects-4F46E5?style=for-the-badge&logo=github"/>
 </a>
 <a href="https://www.java.com/">
-  <img src="https://img.shields.io/badge/Java-Developer-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/Java-Development-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me | 关于我
+<div align="center">
 
-🇬🇧 **English**
+## 👋 HELLO, I'M MAHY
 
-I'm Mahy, a software developer focused on Java engineering, full-stack development and AI-powered applications.
+### Java Full-Stack Engineer | AI Solutions Developer
 
-I enjoy designing and building complete software solutions across frontend, backend, databases, middleware and system architecture.
+**Design · Develop · Integrate · Innovate**
 
-My goal is to combine solid engineering practices with AI capabilities to create scalable, intelligent and practical products.
+从系统架构到代码实现，从前端交互到后端服务，
+从数据库与中间件到人工智能应用。
 
-🇨🇳 **中文**
+**Building Complete Software Solutions with Intelligence.**
 
-你好，我是 Mahy，一名专注于 Java 开发、全栈软件工程和 AI 应用开发的技术开发者。
-
-我关注完整的软件产品研发流程，包括：
-
-- 🎨 前端开发与交互设计
-- ⚙️ Java 后端开发与业务架构
-- 🗄️ 数据库设计、优化与数据管理
-- 🔗 中间件、缓存、消息队列与系统集成
-- 🤖 AI 应用设计、大模型接入与智能化开发
-- 🚀 软件部署、性能优化与工程化建设
-
-**My Philosophy | 我的开发理念**
-
-> Good software is not just about writing code.
-> It's about designing systems, solving problems and creating value.
-
-> 优秀的软件不只是编写代码，更是设计系统、解决问题、创造价值。
+</div>
 
 ---
 
-## 🧩 Technical Domains | 技术领域
+## 👨‍💻 ABOUT ME | 关于我
+
+🇬🇧 **English**
+
+I'm Mahy, a software developer focused on Java full-stack engineering and AI-powered software development.
+
+I am interested in the complete software engineering lifecycle, including frontend development, backend architecture, database engineering, middleware integration, system deployment and AI application design.
+
+I enjoy turning ideas into practical software products through thoughtful architecture and engineering.
+
+🇨🇳 **中文**
+
+你好，我是 Mahy。
+
+我专注于 Java 全栈开发与 AI 智能应用设计，关注完整的软件工程体系，而不仅仅是单一的编程语言或技术框架。
+
+我的技术方向涵盖：
+
+- 🎨 前端工程：页面设计、交互体验、前端架构
+- ⚙️ 后端工程：Java、Spring Boot、业务系统、API
+- 🗄️ 数据库工程：数据库设计、SQL、性能优化
+- 🔗 中间件工程：缓存、消息队列、服务集成
+- 🤖 AI 工程：大模型接入、RAG、智能体、AI 工作流
+- 🚀 DevOps：容器化、自动化部署、系统运维
+
+**My Mission**
+
+Build reliable systems, integrate intelligent technologies, and create software that makes a difference.
+
+构建可靠的软件系统，融合智能技术，创造真正有价值的软件产品。
+
+---
+
+## 🧠 ENGINEERING CAPABILITIES | 技术领域
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🎨 Frontend Development
-**前端开发**
+### 🎨 FRONTEND ENGINEERING
+
+**前端工程**
 
 - Web Application Development
-- Responsive UI Design
-- Frontend Architecture
+- Responsive UI / UX Design
+- Component-based Architecture
+- Frontend Performance Optimization
 - API Integration
-- User Experience Design
 
 </td>
 <td width="50%" valign="top">
 
-### ⚙️ Backend Development
-**后端开发**
+### ⚙️ JAVA BACKEND ENGINEERING
+
+**Java 后端工程**
 
 - Java Application Development
 - Spring Boot / Spring Framework
@@ -96,55 +102,61 @@ My goal is to combine solid engineering practices with AI capabilities to create
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-### 🗄️ Database Engineering
+### 🗄️ DATABASE ENGINEERING
+
 **数据库工程**
 
 - Relational Database Design
-- SQL & Query Optimization
+- MySQL / PostgreSQL
+- SQL Optimization
 - Data Modeling
 - Database Performance
-- Data Persistence
 
 </td>
 <td width="50%" valign="top">
 
-### 🔗 Middleware & Architecture
-**中间件与系统架构**
+### 🔗 MIDDLEWARE & DISTRIBUTED SYSTEMS
+
+**中间件与分布式系统**
 
 - Redis Cache
-- Message Queue
-- Distributed Systems
+- Kafka / RabbitMQ
 - API Gateway
-- System Integration
+- Distributed Architecture
+- Service Integration
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 AI Engineering
-**人工智能开发**
+### 🤖 AI APPLICATION ENGINEERING
 
-- LLM Application Development
+**AI 应用工程**
+
+- Large Language Models
 - AI API Integration
-- Prompt Engineering
-- AI Workflow Design
-- Intelligent Agents
+- Retrieval-Augmented Generation
+- AI Agents
+- Intelligent Workflow Automation
 
 </td>
 <td width="50%" valign="top">
 
-### 🚀 DevOps & Engineering
-**工程化与部署**
+### 🚀 DEVOPS & INFRASTRUCTURE
 
-- Git & CI/CD
+**工程化与基础设施**
+
+- Git / CI/CD
 - Docker
+- Kubernetes
 - Linux
 - Application Deployment
-- System Monitoring
 
 </td>
 </tr>
@@ -152,113 +164,132 @@ My goal is to combine solid engineering practices with AI capabilities to create
 
 ---
 
-## 🛠️ Technology Stack | 技术栈
-
-### Programming Languages | 编程语言
+## 🛠️ TECHNOLOGY STACK | 技术栈
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,js,ts,python,html,css" />
+### PROGRAMMING LANGUAGES
 
-</div>
+<img src="https://skillicons.dev/icons?i=java,js,ts,python,html,css&theme=dark" />
 
-### Frontend | 前端技术
+### FRONTEND
 
-<div align="center">
+<img src="https://skillicons.dev/icons?i=vue,react,vite,tailwind,nodejs&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=vue,react,vite,tailwind,nodejs" />
+### JAVA BACKEND
 
-</div>
+<img src="https://skillicons.dev/icons?i=spring,maven,gradle,hibernate&theme=dark" />
 
-### Backend | 后端技术
+### DATABASE & MIDDLEWARE
 
-<div align="center">
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,kafka,rabbitmq&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=spring,maven,gradle,hibernate" />
+### AI & LLM
 
-</div>
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/LLM-Engineering-6D5AE6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-Knowledge%20Systems-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI-Agents-0891B2?style=for-the-badge"/>
 
-### Database & Middleware | 数据库与中间件
+### TOOLS & INFRASTRUCTURE
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,redis,mongodb,kafka,rabbitmq" />
-
-</div>
-
-### AI & Large Language Models | AI 与大模型
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/LLM-Applications-7C3AED?style=for-the-badge" />
-<img src="https://img.shields.io/badge/RAG-Knowledge%20Systems-2563EB?style=for-the-badge" />
-<img src="https://img.shields.io/badge/AI-Agents-0EA5E9?style=for-the-badge" />
-
-</div>
-
-### Tools & Infrastructure | 开发工具与基础设施
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,linux,nginx,idea,vscode" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,linux,nginx,idea,vscode&theme=dark" />
 
 </div>
 
 ---
 
-## 🚀 Featured Projects | 核心项目
+## 🏗️ SOFTWARE ARCHITECTURE | 软件架构能力
 
-### 01. AI Data Studio
+<div align="center">
+
+```mermaid
+flowchart TB
+    A["🎨 Frontend Layer<br/>Vue / React / Web UI"]
+    B["⚙️ Backend Layer<br/>Java / Spring Boot"]
+    C["🔗 Middleware Layer<br/>Redis / Kafka / Gateway"]
+    D["🗄️ Data Layer<br/>MySQL / PostgreSQL / MongoDB"]
+    E["🤖 AI Layer<br/>LLM / RAG / AI Agents"]
+
+    A --> B
+    B --> C
+    C --> D
+    B --> E
+    E --> D
+```
+
+**From User Experience to Intelligent Backend Systems**
+
+</div>
+
+---
+
+## 🚀 FEATURED PROJECTS | 核心项目
+
+### 01 · AI DATA STUDIO
 
 **AI-Powered Intelligent Data Analytics Platform**
 
-一款面向 Windows 桌面环境的 AI 智能数据分析平台。
+面向 Windows 桌面环境的 AI 智能数据分析软件。
 
-**Planned Features | 规划功能**
+**Planned Features**
 
-- 📂 Excel / CSV / JSON data import
-- 🧹 Data cleaning and processing
-- 📊 Statistical analysis and visualization
-- 🤖 AI-powered data insights
-- 📑 Automated report generation
-- 🖥️ Modern desktop application interface
+- Excel / CSV / JSON Data Import
+- Intelligent Data Cleaning
+- Statistical Analysis
+- Data Visualization
+- AI-Powered Insights
+- Automated Reports
 
-**Planned Stack**
+**Technology**
 
 `Python` `PySide6` `Pandas` `NumPy` `DuckDB` `SQLite` `OpenAI API`
 
-**Status:** 🚧 In Development
+<sub>🚧 Status: In Development | 开发中</sub>
 
 ---
 
-### 02. AI Application Ecosystem
+### 02 · AI APPLICATION ECOSYSTEM
 
 **Intelligent AI Application Development**
 
-探索大语言模型、AI 工作流、智能体和企业级 AI 应用的设计与实现。
-
-**Focus Areas**
+探索大语言模型与智能应用的设计、集成和工程化实现。
 
 - LLM Integration
 - RAG Knowledge Base
 - AI Agents
-- Intelligent Workflow Automation
-- AI-powered Software Products
+- Intelligent Automation
+- AI-powered Applications
 
-**Status:** 🌱 Exploring & Building
+<sub>🌱 Status: Exploring & Building | 持续探索与开发</sub>
 
 ---
 
-## 📊 GitHub Analytics | GitHub 数据
+### 03 · JAVA ENTERPRISE APPLICATIONS
+
+**Enterprise Java Software Engineering**
+
+Java 企业级应用与全栈软件工程实践。
+
+- Spring Boot Applications
+- RESTful Services
+- Database Architecture
+- Middleware Integration
+- Distributed System Design
+
+<sub>🌱 Status: Engineering & Development</sub>
+
+---
+
+## 📊 GITHUB ANALYTICS | 开发数据
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=itmahy001&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=itmahy001&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itmahy001&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itmahy001&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
-<br/>
+<br/><br/>
 
 <img width="95%" src="https://streak-stats.demolab.com?user=itmahy001&theme=tokyonight&hide_border=true" />
 
@@ -266,44 +297,52 @@ My goal is to combine solid engineering practices with AI capabilities to create
 
 ---
 
-## 🎯 Current Focus | 当前方向
+## 🎯 CURRENT FOCUS | 当前技术方向
 
-- 🔥 Java Backend & Full-Stack Engineering
-- 🤖 AI Application Design & Development
-- 🏗️ Software Architecture & System Design
-- 🗄️ Database & Middleware Engineering
-- 🚀 Building Practical AI-powered Products
+<div align="center">
 
----
+| Domain | Focus |
+|:---|:---|
+| ☕ Java | Backend & Enterprise Development |
+| 🎨 Frontend | Modern Web Applications |
+| 🗄️ Database | Data Modeling & Optimization |
+| 🔗 Middleware | Distributed Systems & Integration |
+| 🤖 AI | LLM / RAG / AI Agents |
+| 🚀 DevOps | Docker / CI/CD / Deployment |
 
-## 🌱 Engineering Principles | 工程理念
-
-- **Clean Code** — Write readable and maintainable code.
-- **Scalable Architecture** — Build systems for future growth.
-- **Security First** — Treat security as a core engineering principle.
-- **Continuous Learning** — Keep exploring new technologies.
-- **Practical Innovation** — Turn ideas into working products.
+</div>
 
 ---
 
-## 🤝 Let's Connect | 技术交流
+## 💡 ENGINEERING PHILOSOPHY | 工程理念
 
-Interested in software engineering, Java development, AI applications and open-source collaboration.
+- **Clean Code** — Write maintainable and readable software.
+- **System Thinking** — Design beyond individual components.
+- **Scalability** — Build for reliability and future growth.
+- **Security First** — Make security part of engineering.
+- **Continuous Innovation** — Keep learning and improving.
+- **AI Empowerment** — Use intelligent technologies to solve real problems.
 
-欢迎交流 Java、全栈架构、AI 应用开发及软件产品设计。
+---
+
+## 🤝 LET'S CONNECT | 技术交流
+
+Interested in Java engineering, full-stack development, AI applications, system architecture and open-source collaboration.
+
+欢迎交流 Java 全栈开发、AI 应用设计、系统架构、数据库、中间件及开源技术。
 
 <div align="center">
 
 <a href="https://github.com/itmahy001">
-  <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GitHub-ITMAHY001-181717?style=for-the-badge&logo=github"/>
 </a>
 
 <br/><br/>
 
-**Build Systems. Empower Intelligence. Create the Future.**
+### BUILD SYSTEMS. EMPOWER INTELLIGENCE. CREATE THE FUTURE.
 
-构建系统 · 赋能智能 · 创造未来
+### 构建系统 · 赋能智能 · 创造未来
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:312E81,100:080B1A&height=130&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:312E81,100:050816&height=150&section=footer" />
 
 </div>
