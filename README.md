@@ -1,7 +1,7 @@
 
 <!--
   AI Developer GitHub Profile
-  Replace YOUR_USERNAME with your actual GitHub username.
+  Replace itmahy001 with your actual GitHub username.
 -->
 
 <div align="center">
@@ -9,7 +9,7 @@
 <!-- Header Banner -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:6366F1&height=220&section=header&text=AI%20Developer&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Building%20Intelligent%20Solutions%20with%20AI&descAlignY=60&descSize=18" />
 
-# 👋 Hello, I'm YOUR_NAME
+# 👋 Hello, I'm Mahy
 
 ### AI Engineer · Python Developer · Data Analytics
 
@@ -17,7 +17,7 @@
 
 将数据转化为智能，让创意成为现实。
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/itmahy001)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![AI](https://img.shields.io/badge/Artificial_Intelligence-7C3AED?style=for-the-badge&logo=openai&logoColor=white)](https://openai.com/)
 
@@ -96,11 +96,11 @@ My interests include Python development, AI integration, data processing, and de
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=itmahy001&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itmahy001&layout=compact&theme=tokyonight&hide_border=true" />
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=itmahy001&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -124,7 +124,7 @@ My interests include Python development, AI integration, data processing, and de
 
 一起探索 AI 的可能性，创造真正有价值的软件。
 
-[![GitHub](https://img.shields.io/badge/GitHub-Visit_My_Profile-181717?style=for-the-badge&logo=github)](https://github.com/YOUR_USERNAME)
+[![GitHub](https://img.shields.io/badge/GitHub-Visit_My_Profile-181717?style=for-the-badge&logo=github)](https://github.com/itmahy001)
 
 </div>
 
